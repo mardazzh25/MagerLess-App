@@ -4,7 +4,7 @@ MagerLess adalah aplikasi belajar mandiri berbasis Python dengan antarmuka Custo
 
 ## Menjalankan aplikasi
 
-1. Gunakan Python 3.10 atau lebih baru.
+1. Gunakan Python 3.10–3.13 (direkomendasikan 3.13).
 2. Buka terminal pada folder `MagerLess`.
 3. Install dependensi dengan `pip install -r requirements.txt`.
 4. Jalankan GUI dengan `python run_gui.py`.
@@ -33,7 +33,7 @@ Jika kategori dengan tingkat kesulitan yang diminta tidak memiliki cukup soal, a
 
 - Aplikasi tidak mengunci sistem operasi atau mencegah pengguna membuka aplikasi lain. Hal tersebut memerlukan izin dan mekanisme khusus sistem operasi. Sebagai pengganti yang aman, MagerLess mengunci navigasi internal saat sesi aktif dan menjeda timer ketika jendela kehilangan fokus.
 - Refleksi diminta setiap lima menit. Hanya waktu yang tervalidasi melalui refleksi yang masuk ke total waktu belajar. Pengguna tetap perlu mengerjakan aktivitas belajar secara jujur; aplikasi desktop tidak dapat membuktikan perhatian seseorang secara sempurna.
-- Focus Music masih berupa informasi pilihan track karena proyek belum menyertakan file audio.
+- Focus Music sudah menyertakan file audio lokal (`.mp3`) di folder `magerless_app/assets/music/`, yaitu `fire.mp3`, `lofi.mp3`, `piano.mp3`, dan `rainy.mp3`.
 - Community menyimpan data lokal pada komputer yang sama, belum menjadi forum online lintas perangkat.
 - Password akun baru disimpan menggunakan PBKDF2. Password akun lama yang masih tersimpan dalam format awal akan diubah ke hash saat login berhasil.
 
@@ -47,7 +47,7 @@ Catatan kompatibilitas GUI: aplikasi menggunakan tema bawaan lengkap CustomTkint
 
 ## Redesign lavender + study cat
 
-Versi revisi ini memakai tampilan light lavender dengan komponen rounded, kartu putih/lilac, dan ilustrasi maskot kucing belajar. Dashboard dan Focus Mode mendapat tata letak baru; menu Study Checklist menyediakan daftar misi interaktif yang tersimpan per pengguna di `magerless_data/study_checklist.json`. Ilustrasi maskot berada di `magerless_app/assets/study_cat.png`.
+Versi revisi ini memakai tampilan light lavender dengan komponen rounded, kartu putih/lilac, tema kustom `magerless_app/purple_theme.json`, serta ilustrasi maskot (`study_cat.png`, `progress_mascot.png`, dan `quiz_mascot.png`) di folder `magerless_app/assets/`. Dashboard dan Focus Mode mendapat tata letak baru; menu Study Checklist menyediakan daftar misi interaktif yang tersimpan per pengguna di `magerless_data/study_checklist.json`. Fitur Community juga menyimpan catatan gambar yang dibagikan di folder `magerless_data/shared_notes/`.
 
 Fitur inti sebelumnya (akun, API soal, quiz, chatbot, progress, notes, flashcard, community, serta validasi Focus Mode) tetap dipertahankan.
 
