@@ -1,0 +1,51 @@
+[
+  {
+    "note_id": "Ne0a030986e",
+    "user_id": 2,
+    "session_id": "manual",
+    "content": "Python dirilis Februari 1991",
+    "created_at": "2026-12-09 22:07:59"
+  },
+  {
+    "note_id": "Ne10822a349",
+    "user_id": 1,
+    "session_id": "focus",
+    "content": "print(\"Hello World\")",
+    "created_at": "2026-12-20 19:23:05"
+  },
+  {
+    "note_id": "Ne40a840488",
+    "user_id": 1,
+    "session_id": "focus",
+    "content": "print(\"Hello World\")",
+    "created_at": "2026-12-20 19:23:06"
+  },
+  {
+    "note_id": "N7589bdf146",
+    "user_id": 1,
+    "session_id": "focus",
+    "content": "print(\"Hello World\")",
+    "created_at": "2026-12-20 19:23:26"
+  },
+  {
+    "note_id": "Nc28ccb39eb",
+    "user_id": 1,
+    "session_id": "focus",
+    "content": "print(\"Hello World\")",
+    "created_at": "2026-12-20 19:23:27"
+  },
+  {
+    "note_id": "N7cbcf2cf7a",
+    "user_id": 1,
+    "session_id": "focus",
+    "content": "print(\"Hello World\")",
+    "created_at": "2026-12-20 19:23:28"
+  },
+  {
+    "note_id": "Ne08fed8499",
+    "user_id": 1,
+    "session_id": "focus",
+    "content": "print(\"Hello World\")",
+    "created_at": "2026-12-20 19:31:27"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "card_id": "Fcbd79d6cc7",
+    "user_id": 2,
+    "subject": "Python",
+    "question": "Apa fungsi print() dalam Python?",
+    "answer": "Menampilkan output ke layar",
+    "mastered": false,
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "card_id": "F1e6f263761",
+    "user_id": 2,
+    "subject": "Python",
+    "question": "Apa fungsi input() dalam Python?",
+    "answer": "Menerima masukan dari pengguna.",
+    "mastered": false,
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "card_id": "Fed9aa2ea51",
+    "user_id": 2,
+    "subject": "Python",
+    "question": "Apa yang dimaksud dengan variabel dalam Python?",
+    "answer": "Tempat untuk menyimpan data.",
+    "mastered": true,
+    "correct": 1,
+    "wrong": 0
+  },
+  {
+    "card_id": "F010578fdd9",
+    "user_id": 2,
+    "subject": "Python",
+    "question": "Apa output dari kode berikut?\n\nprint(2 + 3)",
+    "answer": "5",
+    "mastered": false,
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "card_id": "F4432d54834",
+    "user_id": 2,
+    "subject": "Python",
+    "question": "Apa fungsi tanda # dalam Python?",
+    "answer": "Membuat komentar yang tidak dijalankan oleh program.",
+    "mastered": false,
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "card_id": "F207a845886",
+    "user_id": 3,
+    "subject": "biologi",
+    "question": "Apa fungsi utama dari organel mitokondria dalam sel?",
+    "answer": "Mitokondria berfungsi sebagai tempat penghasil energi atau ATP melalui proses respirasi seluler.",
+    "mastered": true,
+    "correct": 1,
+    "wrong": 2
+  },
+  {
+    "card_id": "F81cc62896e",
+    "user_id": 3,
+    "subject": "biologi",
+    "question": "Sebutkan perbedaan utama antara DNA dan RNA!",
+    "answer": "DNA memiliki struktur untai ganda dengan gula deoksiribosa, sedangkan RNA beruntai tunggal dengan gula ribosa.",
+    "mastered": false,
+    "correct": 2,
+    "wrong": 1
+  },
+  {
+    "card_id": "F37168256c1",
+    "user_id": 3,
+    "subject": "biologi",
+    "question": "Apa yang dimaksud dengan proses fotosintesis pada tumbuhan?",
+    "answer": "Fotosintesis adalah proses pembentukan zat makanan (glukosa) oleh tumbuhan menggunakan bantuan cahaya matahari, air, dan karbon dioksida.",
+    "mastered": true,
+    "correct": 2,
+    "wrong": 0
+  },
+  {
+    "card_id": "F39a2db1604",
+    "user_id": 3,
+    "subject": "biologi",
+    "question": "Jelaskan apa itu keanekaragaman hayati tingkat gen!",
+    "answer": "Keanekaragaman gen adalah variasi susunan genetik dalam satu spesies yang memunculkan keanekaragaman sifat atau varietas.",
+    "mastered": true,
+    "correct": 2,
+    "wrong": 0
+  },
+  {
+    "card_id": "Fb405ddc2a8",
+    "user_id": 3,
+    "subject": "biologi",
+    "question": "Apa peran enzim dalam metabolisme tubuh?",
+    "answer": "Enzim berfungsi sebagai biokatalisator yang mempercepat laju reaksi kimia dalam tubuh tanpa ikut bereaksi.",
+    "mastered": false,
+    "correct": 2,
+    "wrong": 1
+  },
+  {
+    "card_id": "F5d53b3c8fa",
+    "user_id": 3,
+    "subject": "akuntansi",
+    "question": "Apa yang dimaksud dengan persamaan dasar akuntansi?",
+    "answer": "Persamaan dasar akuntansi adalah hubungan matematis antara Harta (Aset), Utang (Liabilitas), dan Modal (Ekuitas), yang dirumuskan sebagai Harta = Utang + Modal.",
+    "mastered": true,
+    "correct": 2,
+    "wrong": 0
+  },
+  {
+    "card_id": "F5ee58be8ab",
+    "user_id": 3,
+    "subject": "akuntansi",
+    "question": "Sebutkan dua jenis saldo normal untuk akun Pendapatan dan Beban.",
+    "answer": "Pendapatan memiliki saldo normal di sebelah Kredit, sedangkan Beban memiliki saldo normal di sebelah Debit.",
+    "mastered": true,
+    "correct": 1,
+    "wrong": 1
+  },
+  {
+    "card_id": "F49c137b0e4",
+    "user_id": 3,
+    "subject": "akuntansi",
+    "question": "Apa fungsi utama dari jurnal umum dalam siklus akuntansi?",
+    "answer": "Jurnal umum berfungsi sebagai catatan kronologis pertama untuk mencatat semua transaksi keuangan berdasarkan bukti transaksi sebelum diposting ke buku besar.",
+    "mastered": true,
+    "correct": 2,
+    "wrong": 0
+  },
+  {
+    "card_id": "F171e041ad6",
+    "user_id": 3,
+    "subject": "akuntansi",
+    "question": "Apa perbedaan utama antara perusahaan dagang dan perusahaan jasa?",
+    "answer": "Perusahaan jasa menjual layanan tak berwujud, sedangkan perusahaan dagang membeli dan menjual kembali barang fisik tanpa mengubah bentuknya.",
+    "mastered": true,
+    "correct": 1,
+    "wrong": 1
+  },
+  {
+    "card_id": "F9824fc64ee",
+    "user_id": 3,
+    "subject": "akuntansi",
+    "question": "Mengapa perusahaan perlu membuat laporan laba rugi pada akhir periode?",
+    "answer": "Laporan laba rugi dibuat untuk mengetahui jumlah pendapatan yang diperoleh dan total beban yang dikeluarkan, sehingga dapat diketahui apakah perusahaan mengalami laba atau rugi.",
+    "mastered": true,
+    "correct": 2,
+    "wrong": 0
+  },
+  {
+    "card_id": "F24ec754865",
+    "user_id": 3,
+    "subject": "biologi",
+    "question": "Apa fungsi utama dari organel mitokondria dalam sel?",
+    "answer": "Mitokondria berfungsi sebagai tempat respirasi seluler yang menghasilkan energi (ATP) bagi sel.",
+    "mastered": false,
+    "correct": 0,
+    "wrong": 1
+  },
+  {
+    "card_id": "F2de0cd7dac",
+    "user_id": 3,
+    "subject": "biologi",
+    "question": "Sebutkan perbedaan utama antara DNA dan RNA!",
+    "answer": "DNA memiliki struktur untai ganda dan basa timin, sedangkan RNA beruntai tunggal dan memiliki basa urasil.",
+    "mastered": false,
+    "correct": 0,
+    "wrong": 1
+  },
+  {
+    "card_id": "Fe71169df44",
+    "user_id": 3,
+    "subject": "biologi",
+    "question": "Apa yang dimaksud dengan proses fotosintesis?",
+    "answer": "Fotosintesis adalah proses tumbuhan mengubah karbon dioksida dan air menjadi glukosa dan oksigen menggunakan bantuan cahaya matahari.",
+    "mastered": true,
+    "correct": 1,
+    "wrong": 0
+  },
+  {
+    "card_id": "F20eb63037e",
+    "user_id": 3,
+    "subject": "biologi",
+    "question": "Jelaskan apa itu keanekaragaman hayati tingkat genetik!",
+    "answer": "Keanekaragaman genetik adalah variasi gen yang terjadi dalam satu spesies yang sama, contohnya berbagai varietas pada tanaman padi.",
+    "mastered": true,
+    "correct": 1,
+    "wrong": 0
+  },
+  {
+    "card_id": "F7df5cc4dbc",
+    "user_id": 3,
+    "subject": "biologi",
+    "question": "Apa peran enzim dalam metabolisme tubuh?",
+    "answer": "Enzim berfungsi sebagai biokatalisator yang mempercepat laju reaksi kimia dalam tubuh tanpa ikut bereaksi.",
+    "mastered": true,
+    "correct": 1,
+    "wrong": 0
+  }
+]

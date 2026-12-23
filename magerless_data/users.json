@@ -1,0 +1,31 @@
+[
+  {
+    "user_id": 1,
+    "username": "miaw",
+    "password": "pbkdf2_sha256$240000$3aa9edc1a4aab1a352054505809991cf$014c6741afe0c83674ebdf492d965443ff027b95f67a011b572b4bb19cf24a48",
+    "education_level": "Perguruan Tinggi",
+    "subjects": [
+      "python"
+    ]
+  },
+  {
+    "user_id": 2,
+    "username": "dan",
+    "password": "pbkdf2_sha256$240000$86f32839f48c99e041b34ab9ec695e32$464cc9f6fa11aee6b2bf4cfbd53a1900b72bc0f5406d8576664560f3779fd2d5",
+    "education_level": "Perguruan Tinggi",
+    "subjects": [
+      "Python",
+      "C++"
+    ]
+  },
+  {
+    "user_id": 3,
+    "username": "zaza",
+    "password": "pbkdf2_sha256$240000$ca0a4c12f567a189a8eb930046fa2a00$0e3bc512a9528a6862527c55eda5bac4a1730083410e0932df7c9c87ee03090e",
+    "education_level": "SMA / SMK",
+    "subjects": [
+      "biologi",
+      "akuntansi"
+    ]
+  }
+]

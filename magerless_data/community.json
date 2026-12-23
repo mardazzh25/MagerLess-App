@@ -1,0 +1,35 @@
+{
+  "questions": [
+    {
+      "post_id": 1,
+      "user_id": 2,
+      "author": "dan",
+      "title": "Kapan Python dirilis ?",
+      "subject": "Belajar",
+      "created_at": "2026-12-09 21:41:47",
+      "content": "Kapan Python dirilis ?",
+      "answers": [
+        {
+          "answer_id": 1,
+          "question_id": 1,
+          "user_id": 2,
+          "author": "dan",
+          "content": "Februari 1991",
+          "created_at": "2026-12-09 22:03:44"
+        }
+      ]
+    }
+  ],
+  "shared_notes": [
+    {
+      "post_id": 1,
+      "user_id": 2,
+      "author": "dan",
+      "title": "Teks Negosiasi",
+      "subject": "Bahasa Indonesia",
+      "created_at": "2026-12-10 01:04:49",
+      "content": "",
+      "image_path": "C:\\Dan's Work\\program\\Python\\MagerLess\\magerless_data\\shared_notes\\shared_304e20ce8d0f4707aececaae4c122ac5.jpeg"
+    }
+  ]
+}
